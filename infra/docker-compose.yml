@@ -1,0 +1,39 @@
+services:
+  mongodb:
+    image: mongo:7.0.16
+    restart: unless-stopped
+    ports: ["27017:27017"]
+    volumes: ["mongo-data:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ping:1}).ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  api:
+    build: ../backend
+    env_file: ../.env
+    environment:
+      MONGODB_URI: mongodb://mongodb:27017
+      DATA_DIR: /app/data
+    ports: ["8000:8000"]
+    volumes: ["app-data:/app/data", "../artifacts:/app/artifacts"]
+    depends_on:
+      mongodb: {condition: service_healthy}
+  worker:
+    build: ../backend
+    command: ["python", "-m", "app.worker"]
+    env_file: ../.env
+    environment:
+      MONGODB_URI: mongodb://mongodb:27017
+      DATA_DIR: /app/data
+    volumes: ["app-data:/app/data", "../artifacts:/app/artifacts"]
+    depends_on:
+      mongodb: {condition: service_healthy}
+  web:
+    build: ../frontend
+    environment: ["NEXT_PUBLIC_API_URL=http://localhost:8000"]
+    ports: ["3000:3000"]
+    depends_on: [api]
+volumes:
+  mongo-data:
+  app-data:

@@ -1,0 +1,86 @@
+{
+ "source": "smaple_dataset.zip",
+ "seed": 42,
+ "n_extracted": 1859,
+ "label_mapping": {
+  "other": 0,
+  "<brand>": 1
+ },
+ "class_names": [
+  "legitimate",
+  "phishing"
+ ],
+ "skipped_members": [],
+ "undecodable_or_bad_dims": [],
+ "exact_duplicates_removed": 147,
+ "conflicting_label_duplicates": [],
+ "near_duplicate_pool_files_removed_for_test_overlap": [
+  "other (1).png",
+  "other (14).png",
+  "other (17).png",
+  "other (24).png",
+  "other (42).png",
+  "other (43).png",
+  "other (59).png",
+  "other (69).png",
+  "other (74).png",
+  "other (78).png",
+  "other (79).png",
+  "other (81).png",
+  "other (94).png",
+  "paypal (12).png",
+  "paypal (13).jpg",
+  "paypal (14).png",
+  "paypal (21).jpg",
+  "paypal (23).jpg",
+  "paypal (37).png",
+  "paypal (39).png",
+  "paypal (40).png",
+  "paypal (41).png",
+  "paypal (46).png",
+  "paypal (57).png",
+  "paypal (69).png",
+  "paypal (7).jpg",
+  "paypal (72).png",
+  "paypal (9).png",
+  "wellsfargo (4).jpg",
+  "wellsfargo (55).jpg",
+  "wellsfargo (64).jpg",
+  "yahoo (3).jpg"
+ ],
+ "brands": {
+  "wellsfargo": 87,
+  "paypal": 160,
+  "other": 1357,
+  "yahoo": 76
+ },
+ "splits": {
+  "train": {
+   "n": 498,
+   "classes": {
+    "1": 169,
+    "0": 329
+   }
+  },
+  "val": {
+   "n": 86,
+   "classes": {
+    "0": 57,
+    "1": 29
+   }
+  },
+  "test": {
+   "n": 1096,
+   "classes": {
+    "0": 971,
+    "1": 125
+   }
+  }
+ },
+ "limitations": [
+  "Archive contains screenshots only; there is no URL column, so a URL BiLSTM cannot be trained from it.",
+  "No domain, timestamp or campaign identifiers; near-duplicate clustering (dHash<=4) is the only grouping.",
+  "Phishing class covers only the brands present in the archive; unseen brands are not evaluated.",
+  "Class imbalance: legitimate samples outnumber phishing samples."
+ ]
+}

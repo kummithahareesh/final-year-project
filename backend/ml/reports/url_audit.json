@@ -1,0 +1,36 @@
+{
+ "rows_in": 352395,
+ "rows_out": 341607,
+ "conflicting_urls_dropped": 52,
+ "seed": 42,
+ "by_source": {
+  "phiusiil": {
+   "count": 227127,
+   "mean": 0.43
+  },
+  "urlphish": {
+   "count": 114480,
+   "mean": 0.143
+  }
+ },
+ "splits": {
+  "train": {
+   "n": 247712,
+   "phishing": 87627
+  },
+  "val": {
+   "n": 45847,
+   "phishing": 11986
+  },
+  "test": {
+   "n": 48048,
+   "phishing": 14446
+  }
+ },
+ "domain_overlap_between_splits": 0,
+ "warnings": [
+  "Scheme and 'www.' are stripped before encoding (url-bytes-v2).",
+  "PhiUSIIL legitimate URLs are all bare domains; path presence is a dataset artefact there.",
+  "Public lists are point-in-time snapshots; scores overstate live-traffic performance."
+ ]
+}

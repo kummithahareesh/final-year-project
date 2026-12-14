@@ -1,0 +1,48 @@
+services:
+  api:
+    build: ../backend
+    restart: unless-stopped
+    env_file: ../.env
+    environment:
+      APP_ENV: production
+      DEV_AUTH_ENABLED: "false"
+      DATA_DIR: /app/data
+      MONGODB_URI: ${MONGODB_URI:?Set a TLS-enabled MongoDB URI in the deployment environment}
+      SESSION_SECRET: ${SESSION_SECRET:?Set a random session secret in the deployment environment}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:?Set the Google OAuth client ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:?Set the Google OAuth client secret}
+      GOOGLE_REDIRECT_URI: ${GOOGLE_REDIRECT_URI:?Set the HTTPS OAuth callback URL}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["app-data:/app/data", "model-data:/app/artifacts"]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: ["/tmp"]
+  worker:
+    build: ../backend
+    command: ["python", "-m", "app.worker"]
+    restart: unless-stopped
+    env_file: ../.env
+    environment:
+      APP_ENV: production
+      DEV_AUTH_ENABLED: "false"
+      DATA_DIR: /app/data
+      MONGODB_URI: ${MONGODB_URI:?Set a TLS-enabled MongoDB URI in the deployment environment}
+      SESSION_SECRET: ${SESSION_SECRET:?Set a random session secret in the deployment environment}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:?Set the Google OAuth client ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:?Set the Google OAuth client secret}
+      GOOGLE_REDIRECT_URI: ${GOOGLE_REDIRECT_URI:?Set the HTTPS OAuth callback URL}
+    volumes: ["app-data:/app/data", "model-data:/app/artifacts"]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: ["/tmp"]
+  web:
+    build:
+      context: ../frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:?Set the public HTTPS API URL}
+    restart: unless-stopped
+    ports: ["127.0.0.1:3000:3000"]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  app-data:
+  model-data:

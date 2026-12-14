@@ -1,0 +1,61 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    ".next-build/types/**/*.ts",
+    ".next-build/dev/types/**/*.ts",
+    ".next-visual-check/types/**/*.ts",
+    ".next-visual-check/dev/types/**/*.ts",
+    ".next-final-check/types/**/*.ts",
+    ".next-final-check/dev/types/**/*.ts",
+    ".next-auth-check/types/**/*.ts",
+    ".next-auth-check/dev/types/**/*.ts",
+    ".next-auth-dev/types/**/*.ts",
+    ".next-auth-dev/dev/types/**/*.ts",
+    ".next-signin-final/types/**/*.ts",
+    ".next-signin-final/dev/types/**/*.ts",
+    ".next-verify-auth/types/**/*.ts",
+    ".next-verify-auth/dev/types/**/*.ts",
+    ".next-verify-auth-2/types/**/*.ts",
+    ".next-verify-auth-2/dev/types/**/*.ts",
+    ".next-final-verify/types/**/*.ts",
+    ".next-final-verify/dev/types/**/*.ts",
+    ".next-prod-verify/types/**/*.ts",
+    ".next-prod-verify/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

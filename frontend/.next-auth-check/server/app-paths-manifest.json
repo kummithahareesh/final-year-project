@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/analyze/page": "app/analyze/page.js",
+  "/analyze/screenshot/page": "app/analyze/screenshot/page.js",
+  "/analyze/url/page": "app/analyze/url/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/datasets/page": "app/datasets/page.js",
+  "/feedback/page": "app/feedback/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/training/page": "app/training/page.js"
+}

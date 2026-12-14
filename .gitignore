@@ -1,0 +1,16 @@
+.env
+.venv/
+.cache/
+node_modules/
+.next/
+.next-build/
+.next-verify-auth/
+.next-verify-auth-2/
+__pycache__/
+.pytest_cache/
+.pytest-work/
+*.tsbuildinfo
+coverage/
+data/
+artifacts/
+*.py[cod]

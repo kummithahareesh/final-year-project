@@ -1,0 +1,39 @@
+name: quality
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      mongodb:
+        image: mongo:7.0.16
+        ports: ["27017:27017"]
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ping:1}).ok'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      APP_ENV: development
+      DEV_AUTH_ENABLED: "true"
+      SESSION_SECRET: ci-only-secret-not-for-deployment-123456
+      MONGODB_URI: mongodb://127.0.0.1:27017
+      MONGODB_DATABASE: phishguard_ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python -m pip install -r backend/requirements.lock
+      - run: python -m pip install -e backend --no-deps
+      - run: ruff check backend/app backend/tests
+      - run: ruff format --check backend/app backend/tests
+      - run: pytest backend/tests
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '20', cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run lint && npm run typecheck && npm run test && npm run build
+        working-directory: frontend

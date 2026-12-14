@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/admin/page": "/admin",
+  "/analyze/page": "/analyze",
+  "/analyze/screenshot/page": "/analyze/screenshot",
+  "/analyze/url/page": "/analyze/url",
+  "/dashboard/page": "/dashboard",
+  "/datasets/page": "/datasets",
+  "/feedback/page": "/feedback",
+  "/login/page": "/login",
+  "/page": "/",
+  "/privacy/page": "/privacy",
+  "/profile/page": "/profile",
+  "/training/page": "/training"
+}

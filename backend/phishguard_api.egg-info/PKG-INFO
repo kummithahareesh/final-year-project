@@ -1,0 +1,28 @@
+Metadata-Version: 2.2
+Name: phishguard-api
+Version: 0.1.0
+Requires-Python: <3.13,>=3.11
+Requires-Dist: fastapi==0.115.8
+Requires-Dist: uvicorn[standard]==0.34.0
+Requires-Dist: pydantic-settings==2.7.1
+Requires-Dist: pymongo==4.11
+Requires-Dist: python-multipart==0.0.20
+Requires-Dist: itsdangerous==2.2.0
+Requires-Dist: Pillow==11.1.0
+Requires-Dist: pandas==2.2.3
+Requires-Dist: openpyxl==3.1.5
+Requires-Dist: numpy==2.2.2
+Requires-Dist: scikit-learn==1.6.1
+Requires-Dist: xgboost==2.1.4
+Requires-Dist: Authlib==1.9.0
+Requires-Dist: tldextract==5.4.0
+Requires-Dist: tldextract==5.4.0
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.4; extra == "dev"
+Requires-Dist: httpx==0.28.1; extra == "dev"
+Requires-Dist: ruff==0.9.6; extra == "dev"
+Provides-Extra: vision
+Requires-Dist: torch==2.6.0; extra == "vision"
+Requires-Dist: torchvision==0.21.0; extra == "vision"
+Requires-Dist: timm==1.0.14; extra == "vision"
+Requires-Dist: grad-cam==1.5.5; extra == "vision"

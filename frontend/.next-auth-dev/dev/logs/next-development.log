@@ -1,0 +1,11 @@
+{"timestamp":"00:00:07.301","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:07.303","source":"Server","level":"LOG","message":"  We detected TypeScript in your project and reconfigured your tsconfig.json file for you."}
+{"timestamp":"00:00:07.304","source":"Server","level":"LOG","message":"  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:\n"}
+{"timestamp":"00:00:07.307","source":"Server","level":"LOG","message":"  \t- include was updated to add '.next-auth-dev/types/**/*.ts'"}
+{"timestamp":"00:00:07.307","source":"Server","level":"LOG","message":"  \t- include was updated to add '.next-auth-dev/dev/types/**/*.ts'"}
+{"timestamp":"00:00:07.308","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:08.091","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:15.665","source":"Server","level":"LOG","message":"○ Compiling /login ..."}
+{"timestamp":"00:00:37.228","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:39.922","source":"Server","level":"LOG","message":"✓ Compiled in 4.2s"}
+{"timestamp":"00:04:54.201","source":"Server","level":"LOG","message":"✓ Compiled in 11.6s"}

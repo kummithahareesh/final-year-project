@@ -1,0 +1,125 @@
+{
+ "E1_combined_domain_disjoint": {
+  "test_all": {
+   "n": 48048,
+   "threshold": 0.5399999999999999,
+   "accuracy": 0.9111097236097236,
+   "precision": 0.9069674426045916,
+   "recall": 0.78485393880659,
+   "f1": 0.841503692433295,
+   "roc_auc": 0.9436877422275229,
+   "confusion_matrix": {
+    "tn": 32439,
+    "fp": 1163,
+    "fn": 3108,
+    "tp": 11338
+   },
+   "class_distribution": {
+    "legitimate": 33602,
+    "phishing": 14446
+   }
+  },
+  "test_urlphish": {
+   "n": 17483,
+   "threshold": 0.5399999999999999,
+   "accuracy": 0.9719155751301264,
+   "precision": 0.8950091296409007,
+   "recall": 0.9527048914804017,
+   "f1": 0.922956221559705,
+   "roc_auc": 0.9940318338796373,
+   "confusion_matrix": {
+    "tn": 14051,
+    "fp": 345,
+    "fn": 146,
+    "tp": 2941
+   },
+   "class_distribution": {
+    "legitimate": 14396,
+    "phishing": 3087
+   }
+  },
+  "test_phiusiil": {
+   "n": 30565,
+   "threshold": 0.5399999999999999,
+   "accuracy": 0.8763291346311141,
+   "precision": 0.9112316874660878,
+   "recall": 0.7392376089444493,
+   "f1": 0.8162729658792651,
+   "roc_auc": 0.9136102329292161,
+   "confusion_matrix": {
+    "tn": 18388,
+    "fp": 818,
+    "fn": 2962,
+    "tp": 8397
+   },
+   "class_distribution": {
+    "legitimate": 19206,
+    "phishing": 11359
+   }
+  },
+  "threshold": 0.5399999999999999
+ },
+ "E_train_urlphish__test_phiusiil": {
+  "test_phiusiil(all splits, unseen source)": {
+   "n": 227127,
+   "threshold": 0.27999999999999997,
+   "accuracy": 0.8268149537483435,
+   "precision": 0.9084033613445378,
+   "recall": 0.6641749014387384,
+   "f1": 0.7673242435893645,
+   "roc_auc": 0.8774526356448484,
+   "confusion_matrix": {
+    "tn": 122932,
+    "fp": 6540,
+    "fn": 32795,
+    "tp": 64860
+   },
+   "class_distribution": {
+    "legitimate": 129472,
+    "phishing": 97655
+   }
+  },
+  "threshold": 0.27999999999999997
+ },
+ "E_train_phiusiil__test_urlphish": {
+  "test_urlphish(all splits, unseen source)": {
+   "n": 114480,
+   "threshold": 0.4699999999999999,
+   "accuracy": 0.7753057302585604,
+   "precision": 0.38722559721180144,
+   "recall": 0.9753108997805413,
+   "f1": 0.5543563001334003,
+   "roc_auc": 0.9365967248634764,
+   "confusion_matrix": {
+    "tn": 72758,
+    "fp": 25318,
+    "fn": 405,
+    "tp": 15999
+   },
+   "class_distribution": {
+    "legitimate": 98076,
+    "phishing": 16404
+   }
+  },
+  "threshold": 0.4699999999999999
+ },
+ "shortcut_probe_phiusiil_has_path_rule": {
+  "n": 30565,
+  "threshold": 0.5,
+  "accuracy": 0.7718959594307214,
+  "precision": 1.0,
+  "recall": 0.38621357513865656,
+  "f1": 0.5572208814937127,
+  "roc_auc": 0.6931067875693283,
+  "confusion_matrix": {
+   "tn": 19206,
+   "fp": 0,
+   "fn": 6972,
+   "tp": 4387
+  },
+  "class_distribution": {
+   "legitimate": 19206,
+   "phishing": 11359
+  }
+ }
+}

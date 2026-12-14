@@ -1,0 +1,9 @@
+# Architecture and data persistence
+
+Next.js presents the interface and calls the versioned FastAPI API. FastAPI validates requests, enforces session ownership and roles, runs static URL feature extraction and available model inference, and writes application state to MongoDB. MongoDB stores metadata, server-side sessions, analyses, moderation state, training jobs, model registry entries, and audit events. Uploaded file bytes and model artifacts live in the configured filesystem storage; MongoDB stores their metadata and references. Submitted URLs are never fetched.
+
+The local MongoDB default is `mongodb://127.0.0.1:27017`, database `phishguard_ai`. The runtime creates the named collections on first connection: `users`, `sessions`, `scan_history`, `uploaded_files`, `feedback`, `feedback_likes`, `datasets`, `training_jobs`, `model_registry`, `model_metrics`, `audit_logs`, and `app_settings`. Authentication throttling and reset-token collections are created when those features are used. Indexes are initialized in `backend/app/db.py`.
+
+If the previous `phishguard` database exists, startup copies records by `_id` into `phishguard_ai` without deleting the source. The legacy `analyses` collection maps to `scan_history`; `model_versions` maps to `model_registry`. The copy is safe to repeat and only fills missing destination records. Configure `MONGODB_DATABASE` to use a different database deliberately.
+
+Successful analysis, upload, dataset, training, model, feedback, moderation, session, and audit operations persist records. Analysis history and dashboard metrics query the same persisted collections. Inference reports model-unavailable states when compatible trusted artifacts are absent; no prediction or metric is fabricated. See [the test report](test-report.md) and [security notes](security.md) for current implementation coverage and limitations.

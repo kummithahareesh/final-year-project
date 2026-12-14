@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/layout-3668f6636170ea5a.js"
+4:I[5427,["500","$2","177","$3"],"AppFrame"]
+5:I[7121,[],""]
+6:I[4581,[],""]
+d:"static/chunks/app/privacy/page-81d955088504f011.js"
+e:I[8500,["500","$2","877","$d"],""]
+f:I[484,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[484,[],"$13"]
+15:"MetadataBoundary"
+16:I[484,[],"$15"]
+:HL["/_next/static/css/bea77e43bc4a2dac.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-content","children":["$","article",null,{"className":"panel card","children":[["$","div",null,{"className":"eyebrow","children":"Trust & safety"}],["$","h1",null,{"children":"Privacy, retention, and safe use"}],["$","h2",null,{"children":"Submitted links"}],["$","p",null,{"className":"muted","children":"The application extracts URL structure only. It does not visit, crawl, render, or resolve submitted URLs."}],["$","h2",null,{"children":"Files and reports"}],["$","p",null,{"className":"muted","children":"Screenshots and datasets are stored locally under the configured data directory and associated with the submitting account. Configure retention and protected storage before production use. Do not upload confidential material."}],["$","h2",null,{"children":"Risk assessment"}],["$","p",null,{"className":"muted","children":"A classification is an estimate based on available signals, not a guarantee. Treat unexpected links cautiously even when a result says likely legitimate."}],["$","h2",null,{"children":"Account and data deletion"}],["$","p",null,{"className":"muted","children":"Local development data can be deleted by an administrator from MongoDB and the configured storage directory. A self-service deletion workflow is not yet available in this build."}],["$","$Le",null,{"className":"button secondary","href":"/","children":"Return home"}]]}]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":"privacy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/bea77e43bc4a2dac.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"PhishGuard AI | Safer link decisions"}],["$","meta","1",{"name":"description","content":"Static URL and screenshot risk assessment for suspicious websites."}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"r1kccqeuBAx0sE_dxb2CA"}
+11:null
+8:300
+19:true
+8:C
+18:0
+a:"$undefined"
+7:"$undefined"
+17:"$undefined"
+12:"$undefined"

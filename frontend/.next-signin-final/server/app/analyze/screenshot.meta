@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/analyze/layout,_N_T_/analyze/screenshot/layout,_N_T_/analyze/screenshot/page,_N_T_/analyze/screenshot"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/analyze/screenshot/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/1dd0af9a544985e660bf9d6e0a92a0e9ecc151f63294c89e8b19c7465ac68e06/$/analyze/screenshot",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/analyze/screenshot/page"
+    },
+    "isFallback": false
+  }
+}

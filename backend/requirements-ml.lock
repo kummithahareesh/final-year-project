@@ -1,0 +1,6 @@
+# Optional CPU inference/training dependencies for DenseNet121 and BiLSTM artifacts.
+# These versions were tested together on Python 3.12/Windows CPU.
+torch==2.6.0
+torchvision==0.21.0
+timm==1.0.15
+huggingface_hub==0.29.3
